@@ -8,7 +8,7 @@
 
 **calendar** - https://atlaskit.atlassian.com/packages/core/calendar
 
-**button* - https://atlaskit.atlassian.com/packages/core/button
+**button** - https://atlaskit.atlassian.com/packages/core/button
 
 **count** - https://atlaskit.atlassian.com/packages/core/badge
 
@@ -36,6 +36,10 @@ https://atlaskit.atlassian.com/packages/elements/date
 **css strings** - https://atlaskit.atlassian.com/packages/css-packs/css-reset
 
 **page** - https://atlaskit.atlassian.com/packages/core/page
+
+**page header** - https://atlaskit.atlassian.com/packages/core/page-header
+
+**panel** - https://atlaskit.atlassian.com/packages/bitbucket/panel
 
 **conversation** - https://atlaskit.atlassian.com/packages/editor/conversation
 
@@ -66,4 +70,27 @@ https://atlaskit.atlassian.com/packages/elements/date
 **Notification indicator** - https://atlaskit.atlassian.com/packages/home/notification-indicator, https://atlaskit.atlassian.com/packages/home/notification-log-client
 
 **tour** - https://atlaskit.atlassian.com/packages/core/onboarding
+
+**progress bar** - https://atlaskit.atlassian.com/packages/server/progress-bar
+
+**profilecard** - https://atlaskit.atlassian.com/packages/people-and-teams/profilecard
+
+**progress-indicator** - https://atlaskit.atlassian.com/packages/core/progress-indicator
+
+**progress-tracker** - https://atlaskit.atlassian.com/packages/core/progress-tracker
+
+**reactions** - https://atlaskit.atlassian.com/packages/elements/reactions
+
+**renderer** - https://atlaskit.atlassian.com/packages/editor/renderer
+
+**filter refinement-bar** - https://atlaskit.atlassian.com/packages/jira/refinement-bar?
+
+**share** - https://atlaskit.atlassian.com/packages/elements/share
+
+**spinner** - https://atlaskit.atlassian.com/packages/core/spinner
+
+**status** - https://atlaskit.atlassian.com/packages/elements/status
+
+**table tree** - https://atlaskit.atlassian.com/packages/core/table-tree
+
 
