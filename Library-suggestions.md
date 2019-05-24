@@ -20,7 +20,7 @@
 
 **checkbox** - https://atlaskit.atlassian.com/packages/core/checkbox
 
-**field text** - https://atlaskit.atlassian.com/packages/core/field-text
+**field text** - https://atlaskit.atlassian.com/packages/core/field-text, https://atlaskit.atlassian.com/packages/core/textarea, https://atlaskit.atlassian.com/packages/core/textfield
 
 **tool tips** - https://codesandbox.io/s/ll52nowkv7?from-embed
 
@@ -93,4 +93,29 @@ https://atlaskit.atlassian.com/packages/elements/date
 
 **table tree** - https://atlaskit.atlassian.com/packages/core/table-tree
 
+**tabs** - https://atlaskit.atlassian.com/packages/core/tabs
+
+**tags** - https://atlaskit.atlassian.com/packages/core/tag, https://atlaskit.atlassian.com/packages/core/tag-group
+
+**theme** - https://atlaskit.atlassian.com/packages/core/theme
+
+**error message* - https://atlaskit.atlassian.com/packages/core/inline-message
+
+**width-detector** - https://atlaskit.atlassian.com/packages/core/width-detector
+
+**user-picker** - https://atlaskit.atlassian.com/packages/elements/user-picker
+
+**copy verse** - https://atlaskit.atlassian.com/packages/core/icon-priority, https://atlaskit.atlassian.com/packages/core/icon-object, https://atlaskit.atlassian.com/packages/core/icon-file-type
+
+**icon** - https://atlaskit.atlassian.com/packages/core/icon
+
+**upload** - https://atlaskit.atlassian.com/packages/media/media-card
+
+**avatar picker** - https://atlaskit.atlassian.com/packages/media/media-avatar-picker
+
+**status hightlighter** - https://atlaskit.atlassian.com/packages/core/lozenge
+
+**Layer manger** - https://atlaskit.atlassian.com/packages/core/layer-manager
+
+**inline-edit** - https://atlaskit.atlassian.com/packages/core/inline-edit
 
