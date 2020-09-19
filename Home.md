@@ -1,1 +1,3 @@
-Welcome to the a2g_manager wiki!
+Load tests - Locust / JMeter
+Frontend tests - Cypress
+API tests - requests (python) / any JS lib
